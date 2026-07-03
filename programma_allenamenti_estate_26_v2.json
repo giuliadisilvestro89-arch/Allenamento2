@@ -1,0 +1,22 @@
+{
+  "nome_programma": "Programma allenamenti estate 2026",
+  "versione": "2.0",
+  "durata_settimane": 8,
+  "note": "File di lavoro incrementale.",
+  "settimane": [
+    {
+      "settimana": 1,
+      "allenamenti": [
+        {
+          "id": "TB01",
+          "titolo": "Foundation",
+          "focus": "Posterior Chain + Pull + Stability",
+          "metodo": "Strength + Giant Set + Core",
+          "rpe": 7.5,
+          "durata_minuti": 53,
+          "stato": "bozza_v2"
+        }
+      ]
+    }
+  ]
+}
